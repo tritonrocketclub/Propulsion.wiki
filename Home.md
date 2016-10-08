@@ -5,6 +5,7 @@ This guide will help get new members of the Triton Rocket Club Propulsion Team g
 
 
 **To Do:**
+
 1. Get added to the email listserv
 1. Create a GitHub account if you do not already have one.
 1. Username should be similar to your school username: i.e. cmflannery, cflannery
