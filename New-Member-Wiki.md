@@ -29,7 +29,7 @@ Triton Rocket Club uses Autodesk Inventor 2017 for all 3D modeling. Autodesk Inv
 
 **Computational Fluid Dynamics**
 
-_OpenFOAM_
+_Code_Saturne_
 
 Code_Saturne is a community supported CFD program. A tutorial on how to use it will be created on wikispaces soon. Code_Saturne can be downloaded here. Note, TRC uses version 4.3.0. Assume that any other version will not be supported by our projects.
 
