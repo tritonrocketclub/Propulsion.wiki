@@ -6,14 +6,18 @@ This guide will help get new members of the Triton Rocket Club Propulsion Team g
 
 **To Do:**
 
-1. Get added to the email listserv
+1. Get added to the [email distribution](https://groups.google.com/forum/#!forum/trc-prop/join).
 1. Create a GitHub account if you do not already have one.
-1. Username should be similar to your school username: i.e. cmflannery, cflannery
-1. Request to join the GitHub repo.
-1. Create a slack account and request access from Cameron (cmflannery@ucsd.edu)
-1. Get a student Autodesk account and download Inventor 2017
-1. Join the Facebook group
-1. Create an account on the Rocketry Forum
+ * Username should be similar to your school username: i.e. cmflannery, cflannery
+ * Email Cameron your username to get added to Triton Rocket Club's org
+ * Join the prop team
+1. Create a slack account
+ * Username should be similar to your school username: i.e. cmflannery, cflannery
+ * Email Cameron to ask for permission to join
+1. Get a student Autodesk account and download [Inventor 2017](http://www.autodesk.com/education/free-software/all)
+1. Join the [Facebook group](https://www.facebook.com/groups/UCSDTRC/)
+1. Create an account on the [Rocketry Forum](http://www.rocketryforum.com/)
+1. R
 
 **Software**
 
@@ -25,7 +29,7 @@ Triton Rocket Club uses Autodesk Inventor 2017 for all 3D modeling. Autodesk Inv
 
 **Computational Fluid Dynamics**
 
-_Code_Saturne_
+_OpenFOAM_
 
 Code_Saturne is a community supported CFD program. A tutorial on how to use it will be created on wikispaces soon. Code_Saturne can be downloaded here. Note, TRC uses version 4.3.0. Assume that any other version will not be supported by our projects.
 
