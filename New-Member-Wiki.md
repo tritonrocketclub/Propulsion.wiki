@@ -6,11 +6,8 @@ This guide will help get new members of the Triton Rocket Club Propulsion Team g
 
 **To Do:**
 
+1. Go through the [http://try.github.io/](GitHub tutorial)
 1. Get added to the [email distribution](https://groups.google.com/forum/#!forum/trc-prop/join).
-1. Create a GitHub account if you do not already have one.
- * Username should be similar to your school username: i.e. cmflannery, cflannery
- * Email Cameron your username to get added to Triton Rocket Club's org
- * Join the prop team
 1. Create a slack account
  * Username should be similar to your school username: i.e. cmflannery, cflannery
  * Email Cameron to ask for permission to join
