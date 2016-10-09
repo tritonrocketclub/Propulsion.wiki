@@ -17,7 +17,7 @@ Members.png
 
     Add yourself as a member
 
-![](http://propulsion.wikispaces.com/file/view/Add_new_member.png/589395854/375x322/Add_new_member.png)
+[](http://propulsion.wikispaces.com/file/view/Add_new_member.png/589395854/375x322/Add_new_member.png)
 
     Register for orientation under the tab Classes>Shop Orientation
 
