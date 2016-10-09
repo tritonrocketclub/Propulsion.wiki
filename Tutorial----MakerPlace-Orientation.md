@@ -28,13 +28,13 @@ classes.png
 
 orientation_option.png
 
-Questions/Answers
+## Questions/Answers
 
-    I can't pick the club discount option.
+1. I can't pick the club discount option.
         Contact a TRC executive board member for help.
-    Will I get reimbursed? If so, when?
+2. Will I get reimbursed? If so, when?
         You will be reimbursed for the $15 if TRC recognizes that you have made a contribution to the club. You may request a reimbursement from the Treasurer. 
-    I picked the wrong date for my orientation.
+3. I picked the wrong date for my orientation.
         Contact MakerPlace by phone to get this problem fixed quickly. You will not be able to change the date if the orientation will occur within 24 hours. You may contact them by email, but you must allow 5 business days for them to respond.
-    I can't attend my orientation now.
+4. I can't attend my orientation now.
         Contact MakerPlace immediately to resolve this problem.
