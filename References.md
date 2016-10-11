@@ -1,0 +1,63 @@
+| Tables of Contents       | 
+| ------------- |
+| col 3 is      | 
+| col 2 is      | 
+| zebra stripes | 
+
+Resources
+Table of Contents
+Resources
+Rocketry
+Nakka Rocketry
+Apogee Rockets
+Rocketry Forum
+Hobby Space
+Software
+Autodesk Inventor 2017
+MathCAD
+Engineering Practices
+Preliminary Design Reviews (PDR)
+GD&T
+Libraries
+NASA PMC
+This page will be used to aggregate important resources for the TRC Prop team.
+
+# Rocketry
+## Nakka Rocketry
+Nakka Rocketry is a great reference for amateur rocketry. This should be your first stop for any questions regarding amateur rocketry.
+http://www.nakka-rocketry.net/
+
+## Apogee Rockets
+Good source for amateur rocketry equipment and information.
+https://www.apogeerockets.com/
+
+## Rocketry Forum
+This is a good source for community experience on challenges that we are likely to face. One thing to note is that our 8" and 10" launches are larger than the majority of the launches that are currently being discussed on the forum. That being said, this is still a valuable resource. I would like everyone in the prop team to have an account for this site and to provide our expertise when possible. It is important for the reputation of the club that we share our knowledge when possible.
+http://www.rocketryforum.com/
+
+## Hobby Space
+It has yet to be determined exactly how relevant this website it itself, however, this website does have good links to external sites.
+http://www.hobbyspace.com/Rocketry/
+Another cool note on this website is http://www.hobbyspace.com/Rocketry/rocketry2.html. The engine in the picture is of an aerospike engine. It's a pretty cool design that is rarely used in practice. In fact, there is only one instance that I can think of where an aerospike has been used in practice. Firefly Space Systems
+
+# Software
+Autodesk Inventor 2017
+One of the best references for Autodesk Inventor help is Autodesk's knowledge base.
+
+## MathCAD
+"PTC Mathcad is Engineering Math Software That Allows You to Perform, Analyze, and Share Your Most Vital Calculations." It is recommended that you use screenshots from MathCAD for documentation and presentations.
+
+# Engineering Practices
+## Preliminary Design Reviews (PDR)
+A PDR is used to demonstrate the technical maturity of a design. It is a good marker to make sure that a design is on the right track and ready to continue with development.
+
+For general PDR formatting, refer to NASAs PDR Overview
+NASAs SLS Program is a good reference for example PDRs and formatting. SLS-PDR
+
+## GD&T
+Geometric Dimensioning and Tolerancing (GD&T) is a system for defining tolerances in engineering drawings. The GD&T Handbook is a good start for learning GD&T. However, it is a thorough handbook so you may be better off referring to references on the internet.
+
+# Libraries
+## NASA PMC
+NASA PMC is a database full of previous NASA documents.
+https://www.ncbi.nlm.nih.gov/pmc/funder/nasa/
