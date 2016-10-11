@@ -9,7 +9,7 @@ Pay any club-related dues that you owe to the Treasurer. You will not be able to
 
 Login to MakerPlace using the team's credentials. username: tritonrocket@gmail.com, password: Contact Cameron or Bill
 
-login.png
+![alt text](http://propulsion.wikispaces.com/file/view/login.png/589395822/330x237/login.png "Login")login.png
 
 Navigate to the membership page
 
