@@ -1,10 +1,10 @@
-## Overview
+# Overview
 
-MakerPlace provides Triton Rocket Club with many machine shop tools essential to manufacture the rocket. To use the tools MakerPlace provides, an orientation with the shop must be completed. Each orientation will start at 7pm on Tuesdays. Keep in mind, space is limited and will be on a first come first served basis.The orientation introduces available tools, safety procedures, and shop expectations.
+MakerPlace provides Triton Rocket Club with many machine shop tools essential to manufacture the rocket. To use the tools [MakerPlace](http://makerplace.com/) provides, an orientation with the shop must be completed. Each orientation will start at 7pm on Tuesdays. Keep in mind, space is limited and will be on a first come first served basis.The orientation introduces available tools, safety procedures, and shop expectations.
 
 This serves as a guide on how to register for orientation.
 
-## Steps
+# Steps
 
     Pay any club-related dues that you owe to the Treasurer. You will not be able to register with the TRC discount if you are not cleared.
     Login to MakerPlace using the team's credentials. username: tritonrocket@gmail.com, password: Contact Cameron or Bill
@@ -28,8 +28,7 @@ classes.png
 
 orientation_option.png
 
-## Questions/Answers
-
+# Questions/Answers
 1. I can't pick the club discount option.
         Contact a TRC executive board member for help.
 2. Will I get reimbursed? If so, when?
