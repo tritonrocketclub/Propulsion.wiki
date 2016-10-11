@@ -44,19 +44,19 @@ Another cool note on this website is [http://www.hobbyspace.com/Rocketry/rocketr
 One of the best references for Autodesk Inventor help is Autodesk's [knowledge base](https://knowledge.autodesk.com/support/inventor-products/getting-started?sort=score).
 
 ## MathCAD
-"PTC Mathcad is Engineering Math Software That Allows You to Perform, Analyze, and Share Your Most Vital Calculations." It is recommended that you use screenshots from MathCAD for documentation and presentations.
+"[PTC Mathcad](http://www.ptc.com/engineering-math-software/mathcad/free-download)" is Engineering Math Software That Allows You to Perform, Analyze, and Share Your Most Vital Calculations." It is recommended that you use screenshots from MathCAD for documentation and presentations.
 
 # Engineering Practices
 ## Preliminary Design Reviews (PDR)
 A PDR is used to demonstrate the technical maturity of a design. It is a good marker to make sure that a design is on the right track and ready to continue with development.
 
-For general PDR formatting, refer to NASAs PDR Overview
-NASAs SLS Program is a good reference for example PDRs and formatting. SLS-PDR
+For general PDR formatting, refer to [NASAs PDR Overview](https://github.com/tritonrocketclub/Propulsion/blob/f5c692d4072429fcae54c9670be5a38c53b5ee2d/References/Preliminary%20Design%20Overview.pdf)
+NASAs SLS Program is a good reference for example PDRs and formatting. [SLS-PDR](https://www.nasa.gov/exploration/systems/sls/sls-pdr.html)
 
 ## GD&T
-Geometric Dimensioning and Tolerancing (GD&T) is a system for defining tolerances in engineering drawings. The GD&T Handbook is a good start for learning GD&T. However, it is a thorough handbook so you may be better off referring to references on the internet.
+Geometric Dimensioning and Tolerancing (GD&T) is a system for defining tolerances in engineering drawings. The [GD&T Handbook](https://github.com/tritonrocketclub/Propulsion/blob/cbd94d149be091a3f1643168651bfb8a8539b0c4/References/GD%26T-Handbook.pdf) is a good start for learning GD&T. However, it is a thorough handbook so you may be better off referring to references on the internet.
 
 # Libraries
 ## NASA PMC
 NASA PMC is a database full of previous NASA documents.
-https://www.ncbi.nlm.nih.gov/pmc/funder/nasa/
+[https://www.ncbi.nlm.nih.gov/pmc/funder/nasa/](https://www.ncbi.nlm.nih.gov/pmc/funder/nasa/)
