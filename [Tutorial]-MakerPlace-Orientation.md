@@ -7,9 +7,11 @@ This serves as a guide on how to register for orientation.
 # Steps
 Pay any club-related dues that you owe to the Treasurer. You will not be able to register with the TRC discount if you are not cleared.
 
-Login to MakerPlace using the team's credentials. username: tritonrocket@gmail.com, password: Contact Cameron or Bill
+Login to MakerPlace using the team's credentials. 
+username: tritonrocket@gmail.com
+password: Contact Cameron or Bill
 
-![alt text](http://propulsion.wikispaces.com/file/view/login.png/589395822/330x237/login.png "Login")login.png
+![alt text](http://propulsion.wikispaces.com/file/view/login.png/589395822/330x237/login.png "Login")
 
 Navigate to the membership page
 
