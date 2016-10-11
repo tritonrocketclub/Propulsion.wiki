@@ -1,8 +1,13 @@
 RE:
+
 Reporter:
+
 Next Action: Reserve 3D Printer at Library
+
 Due: 8/20/2016
+
 RE Approval: NO
+
 Prop PM Approval: NO
 
 ## Overview
