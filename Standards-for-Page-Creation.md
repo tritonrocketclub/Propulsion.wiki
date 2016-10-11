@@ -32,11 +32,13 @@ Example: [Tutorial] Getting Started with Wikispaces
 #### Task
 Task pages are generally going to be created by the Project Manager (PM) or Deputy Project Manager (DPM) and they are supposed to contain a summary of what needs to be done. Usually task pages will have a Wikispaces page associated with the task, but this is not necessary.
 
-Any open task pages should be tagged with not_complete so that they show up on the home page as an open task
+Any open task pages should be tagged with not_complete so that they show up on the home page as an open task.
+
 Example: [Task] Code_Saturne Tutorial
 
 #### Release
 A release page should be created once a task is done, but is not limited to Wikispaces pages. They can be linked to other websites or documents, such as an excel sheet or a specific file on the Github. The purpose of the release page is for the PM and/or DPM to sign off a page as being peer reviewed and ready for anyone to read over.
+
 Example: [Release] 8-inch Motor Calcs
 
 #### Work in Progress Modifier
