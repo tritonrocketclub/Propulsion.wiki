@@ -1,25 +1,4 @@
-| Tables of Contents       | 
-| ------------- |
-| col 3 is      | 
-| col 2 is      | 
-| zebra stripes | 
-
-Resources
-Table of Contents
-Resources
-Rocketry
-Nakka Rocketry
-Apogee Rockets
-Rocketry Forum
-Hobby Space
-Software
-Autodesk Inventor 2017
-MathCAD
-Engineering Practices
-Preliminary Design Reviews (PDR)
-GD&T
-Libraries
-NASA PMC
+# Resources
 This page will be used to aggregate important resources for the TRC Prop team.
 
 # Rocketry
