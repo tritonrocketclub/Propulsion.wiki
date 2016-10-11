@@ -11,9 +11,8 @@ While reviewing the nozzle assembly for the 8-inch launch, Cameron and Bill foun
 Consumer quality 3D printers (MakerBot) can be used at the UCSD library for free. The RE for this task will print each of the components of the nozzle at a scale that is small enough to fit on the beds. Support material will be used where necessary and the quality should be set to the highest possible.
 
 ## Actions
-
-    Determine best scale for models based on the print bed dimensions of the MakerBot Replicator 2x. Use version 3.
-    Create MakerBot print file using their software
-    Reserve the 3D printer at the UCSD library
-    Print the nozzle model
+    1. Determine best scale for models based on the print bed dimensions of the MakerBot Replicator 2x. Use version 3.
+    2. Create MakerBot print file using their software
+    3. Reserve the 3D printer at the UCSD library
+    4. Print the nozzle model
 
