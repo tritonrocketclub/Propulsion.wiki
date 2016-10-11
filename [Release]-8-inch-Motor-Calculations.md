@@ -3,5 +3,5 @@ Document: [8-inch Motor Calcs](https://github.com/tritonrocketclub/Propulsion/bl
 
 | Title        | Name| Signature|
 | ------------- |:-------------:| -----:|
-| PM      | Cflannery | Yes|
+| PM      | cflannery | Yes|
 | DPM      | blieu|   Yes |
