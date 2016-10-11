@@ -5,26 +5,26 @@ MakerPlace provides Triton Rocket Club with many machine shop tools essential to
 This serves as a guide on how to register for orientation.
 
 # Steps
+Pay any club-related dues that you owe to the Treasurer. You will not be able to register with the TRC discount if you are not cleared.
 
-    Pay any club-related dues that you owe to the Treasurer. You will not be able to register with the TRC discount if you are not cleared.
-    Login to MakerPlace using the team's credentials. username: tritonrocket@gmail.com, password: Contact Cameron or Bill
+Login to MakerPlace using the team's credentials. username: tritonrocket@gmail.com, password: Contact Cameron or Bill
 
 login.png
 
-    Navigate to the membership page
+Navigate to the membership page
 
 Members.png
 
-    Add yourself as a member
+Add yourself as a member
 
 [](http://propulsion.wikispaces.com/file/view/Add_new_member.png/589395854/375x322/Add_new_member.png)
 
-    Register for orientation under the tab Classes>Shop Orientation
+Register for orientation under the tab Classes>Shop Orientation
 
 classes.png
 
-    Choose the $15 option for robotics club members
-        Pay up front, and TRC will reimburse you
+Choose the $15 option for robotics club members
+Pay up front, and TRC will reimburse you
 
 orientation_option.png
 
