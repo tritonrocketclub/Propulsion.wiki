@@ -25,24 +25,23 @@ This page will be used to aggregate important resources for the TRC Prop team.
 # Rocketry
 ## Nakka Rocketry
 Nakka Rocketry is a great reference for amateur rocketry. This should be your first stop for any questions regarding amateur rocketry.
-http://www.nakka-rocketry.net/
+[http://www.nakka-rocketry.net/](http://www.nakka-rocketry.net/)
 
 ## Apogee Rockets
 Good source for amateur rocketry equipment and information.
-https://www.apogeerockets.com/
+[https://www.apogeerockets.com/](https://www.apogeerockets.com/)
 
 ## Rocketry Forum
 This is a good source for community experience on challenges that we are likely to face. One thing to note is that our 8" and 10" launches are larger than the majority of the launches that are currently being discussed on the forum. That being said, this is still a valuable resource. I would like everyone in the prop team to have an account for this site and to provide our expertise when possible. It is important for the reputation of the club that we share our knowledge when possible.
-http://www.rocketryforum.com/
+[http://www.rocketryforum.com/](http://www.rocketryforum.com/)
 
 ## Hobby Space
 It has yet to be determined exactly how relevant this website it itself, however, this website does have good links to external sites.
-http://www.hobbyspace.com/Rocketry/
-Another cool note on this website is http://www.hobbyspace.com/Rocketry/rocketry2.html. The engine in the picture is of an aerospike engine. It's a pretty cool design that is rarely used in practice. In fact, there is only one instance that I can think of where an aerospike has been used in practice. Firefly Space Systems
-
+[http://www.hobbyspace.com/Rocketry/](http://www.hobbyspace.com/Rocketry/)
+Another cool note on this website is [http://www.hobbyspace.com/Rocketry/rocketry2.html](http://www.hobbyspace.com/Rocketry/rocketry2.html). The engine in the picture is of an [aerospike engine](https://www.wikiwand.com/en/Aerospike_engine). It's a pretty cool design that is rarely used in practice. In fact, there is only one instance that I can think of where an aerospike has been used in practice. [Firefy Space Systems](http://www.fireflyspace.com/)
 # Software
-Autodesk Inventor 2017
-One of the best references for Autodesk Inventor help is Autodesk's knowledge base.
+## Autodesk Inventor 2017
+One of the best references for Autodesk Inventor help is Autodesk's [knowledge base](https://knowledge.autodesk.com/support/inventor-products/getting-started?sort=score).
 
 ## MathCAD
 "PTC Mathcad is Engineering Math Software That Allows You to Perform, Analyze, and Share Your Most Vital Calculations." It is recommended that you use screenshots from MathCAD for documentation and presentations.
