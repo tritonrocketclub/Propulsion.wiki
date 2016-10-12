@@ -1,5 +1,5 @@
 # Overview
-
+![Test](https://github-render.s3.amazonaws.com/prod/96901e4f6b8b3db312dd738c834d0196-render.png?AWSAccessKeyId=AKIAJ4AOLTS5NMHKD5SQ&Signature=wmQSgGG0YYCpaUdYxoIZol%2BT8wo%3D&Expires=1476231552)
 The nozzle features an aluminum carrier, retainer, skirt, phenolic insulation, and graphite throat. The purpose of choosing these materials are dependent on proven engineering methods from previous rocket launches, such as the O-launch.
 The aluminum carrier, retainer, and skirt are chosen to withstand the stress from the propellant. The phenolic provides the nozzle with insulation to prevent any heat from escaping from the system. The graphite provides a very consistent throat diameter to reduce fluctuations in thrust from an increasing throat diameter
 
