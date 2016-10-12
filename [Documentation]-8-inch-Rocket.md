@@ -9,7 +9,8 @@ The aluminum carrier, retainer, and skirt are chosen to withstand the stress fro
 The nozzle consist of five different components to ease manufacturing and maximize thrust. The nozzle converges from a diameter of 7.5-inches to 2.24-inches at 25 degrees, and diverges back to the same starting diameter at 15 degrees. Equations that were used to calculate the geometry includes area of an annulus and excel spreadsheets equations.
 
 ## Aluminum Carrier
-Carrier.PNG
+
+![Aluminum Carrier](http://www.tiikoni.com/tis/view/?id=dfb8d3d)
 
 The aluminum carrier is responsible for holding all the pieces of the nozzle together and withstand stress once the grains are ignited. This nozzle is 6.75-inches in length: 5-inches reserved for the phenolic, 1.75-inches for a continuous smooth contour. As shown above, the aft region of the nozzle is 7.5-inches in diameter, with an additional 0.5 inches overhang from the rear end, to make contact with the aluminum tube housing the propulsion payload. 1/2-inches are in contact with the housing. The rear region of the nozzle is 6.5-inches in diameter, with a thickness of 0.37-inches, to satisfy the aluminum retainer's design requirements: 1/2-inch thickness, O ring fit, and make contact with housing. It is also important to note that starting where the phenolic will be placed, a 15 degree divergence is present.
 
