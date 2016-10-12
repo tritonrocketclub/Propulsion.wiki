@@ -11,24 +11,24 @@ Login to MakerPlace using the team's credentials.
 username: tritonrocket@gmail.com
 password: Contact Cameron or Bill
 
-![alt text](http://propulsion.wikispaces.com/file/view/login.png/589395822/330x237/login.png "Login")
+[[https://github.com/tritonrocketclub/Propulsion/blob/master/Users/blieu/Images/login.png]]
 
 Navigate to the membership page
 
-Members.png
+[[https://github.com/tritonrocketclub/Propulsion/blob/master/Users/blieu/Images/Members.png]]
 
 Add yourself as a member
 
-[](http://propulsion.wikispaces.com/file/view/Add_new_member.png/589395854/375x322/Add_new_member.png)
+[[https://github.com/tritonrocketclub/Propulsion/blob/master/Users/blieu/Images/Add_new_member.png]]
 
 Register for orientation under the tab Classes>Shop Orientation
 
-classes.png
+[[https://github.com/tritonrocketclub/Propulsion/blob/master/Users/blieu/Images/classes.png]]
 
 Choose the $15 option for robotics club members
 Pay up front, and TRC will reimburse you
 
-orientation_option.png
+[[https://github.com/tritonrocketclub/Propulsion/blob/master/Users/blieu/Images/orientation_option.png]]
 
 # Questions/Answers
 1. I can't pick the club discount option.
