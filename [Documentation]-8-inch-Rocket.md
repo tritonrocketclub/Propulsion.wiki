@@ -16,7 +16,8 @@ The aluminum carrier is responsible for holding all the pieces of the nozzle tog
 Two main concerns when designing the aluminum carrier is to have a good fit and a smooth contour for the propellant mass flow while ensuring that each part does not fail under any load. From previous rocket launches, a minimum 1/4-inch fit for each component was chosen and thickness is calculated based on the annulus area equation, A = pi(R^2-r^2). Using the mechanical properties of aluminum(tensile strength: 40,000 psi), divide 66,000, the factor of safety weighted force on the nozzle(Chamber Pressure * Cross Section * Safety Factor * Earth's Gravitational Constant) by the tensile yield strength(40,000) to get 1.65-inch^2, the minimum area for the annulus. Note: remember to use a Factor of Safety(FS) of 2. Using the known outer diameter(OD) of the carrier, 7.5-inches, the minimum inner diameter(ID) is 7.2-inches.
 
 ## Phenolic
-Phenolic.PNG
+
+[[https://github.com/tritonrocketclub/Propulsion/blob/master/Users/blieu/Images/Phenolic.PNG]]
 
 The phenolic serves as a heat conductor to maximize the kinetic energy of propellant products going out of the exit plane. The phenolic is 6.3-inches in length: 4.3-inches reserved for the graphite, 2 inches for a smooth contour. The aft region of the phenolic has a 7-inch diameter, with a 25 degree convergence. Shown above, the aft end diameter increases to 7.5-inches in diameter with a 1/2-inch contact with the housing. The rear end has a 5.8-inch diameter, with a 15 degree divergence from where the graphite slot end. The thickness of this piece is 1/2-inch.
 
@@ -25,14 +26,15 @@ One of the major problems to consider when designing the phenolic is to ensure t
 
 ## Graphite
 
-Graphite.PNG
+[[https://github.com/tritonrocketclub/Propulsion/blob/master/Users/blieu/Images/Graphite.PNG]]
 
 When choosing a material for the nozzle's throat, one of the most important properties is it's resistance to "heat erosion." Graphite is known primiarly for its heat conductivity(due to its delocalized electrons), and from studies and proven past launches, graphite is chosen as the material for the nozzle throat The graphite serves to keep a consistent throat diameter during burning time. The aft region converges at 25 degrees until a throat diameter of 2.26-inches, and diverges at 15 degrees until the rear end. The graphite is 4.3-inches in length, and 1.26-inches thick at the throat region.
 
 The graphite is encompass some converging and diverging areas of the nozzle. Having too little graphite at the throat region would cause it to fail.
 
 ## Aluminum Retainer
-Retainer.PNG
+
+[[https://github.com/tritonrocketclub/Propulsion/blob/master/Users/blieu/Images/Retainer.PNG]]
 
 The aluminum retainer serves to hold an O-ring in place to prevent any gas leakage from the ignited grains. The retainer is 2.5-inches in length: 0.234-inches reserved for O-Ring. This piece contacts the housing with 2.2-inches. The retainer has a thickness of 1/2-inches.
 
