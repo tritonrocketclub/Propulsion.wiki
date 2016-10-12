@@ -26,6 +26,7 @@ One of the major problems to consider when designing the phenolic is to ensure t
 ## Graphite
 
 Graphite.PNG
+
 When choosing a material for the nozzle's throat, one of the most important properties is it's resistance to "heat erosion." Graphite is known primiarly for its heat conductivity(due to its delocalized electrons), and from studies and proven past launches, graphite is chosen as the material for the nozzle throat The graphite serves to keep a consistent throat diameter during burning time. The aft region converges at 25 degrees until a throat diameter of 2.26-inches, and diverges at 15 degrees until the rear end. The graphite is 4.3-inches in length, and 1.26-inches thick at the throat region.
 
 The graphite is encompass some converging and diverging areas of the nozzle. Having too little graphite at the throat region would cause it to fail.
