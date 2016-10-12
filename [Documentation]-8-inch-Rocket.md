@@ -1,5 +1,5 @@
 # Overview
-![Test](https://github-render.s3.amazonaws.com/prod/96901e4f6b8b3db312dd738c834d0196-render.png?AWSAccessKeyId=AKIAJ4AOLTS5NMHKD5SQ&Signature=wmQSgGG0YYCpaUdYxoIZol%2BT8wo%3D&Expires=1476231552)
+
 The nozzle features an aluminum carrier, retainer, skirt, phenolic insulation, and graphite throat. The purpose of choosing these materials are dependent on proven engineering methods from previous rocket launches, such as the O-launch.
 The aluminum carrier, retainer, and skirt are chosen to withstand the stress from the propellant. The phenolic provides the nozzle with insulation to prevent any heat from escaping from the system. The graphite provides a very consistent throat diameter to reduce fluctuations in thrust from an increasing throat diameter
 
@@ -11,7 +11,7 @@ The nozzle consist of five different components to ease manufacturing and maximi
 ## Aluminum Carrier
 Carrier.PNG
 
-
+![Carrier](http://propulsion.wikispaces.com/file/view/Graphite.PNG/590367124/482x597/Graphite.PNG)
 The aluminum carrier is responsible for holding all the pieces of the nozzle together and withstand stress once the grains are ignited. This nozzle is 6.75-inches in length: 5-inches reserved for the phenolic, 1.75-inches for a continuous smooth contour. As shown above, the aft region of the nozzle is 7.5-inches in diameter, with an additional 0.5 inches overhang from the rear end, to make contact with the aluminum tube housing the propulsion payload. 1/2-inches are in contact with the housing. The rear region of the nozzle is 6.5-inches in diameter, with a thickness of 0.37-inches, to satisfy the aluminum retainer's design requirements: 1/2-inch thickness, O ring fit, and make contact with housing. It is also important to note that starting where the phenolic will be placed, a 15 degree divergence is present.
 
 Two main concerns when designing the aluminum carrier is to have a good fit and a smooth contour for the propellant mass flow while ensuring that each part does not fail under any load. From previous rocket launches, a minimum 1/4-inch fit for each component was chosen and thickness is calculated based on the annulus area equation, A = pi(R^2-r^2). Using the mechanical properties of aluminum(tensile strength: 40,000 psi), divide 66,000, the factor of safety weighted force on the nozzle(Chamber Pressure * Cross Section * Safety Factor * Earth's Gravitational Constant) by the tensile yield strength(40,000) to get 1.65-inch^2, the minimum area for the annulus. Note: remember to use a Factor of Safety(FS) of 2. Using the known outer diameter(OD) of the carrier, 7.5-inches, the minimum inner diameter(ID) is 7.2-inches.
