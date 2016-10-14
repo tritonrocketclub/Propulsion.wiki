@@ -6,7 +6,7 @@ This guide will help get new members of the Triton Rocket Club Propulsion Team g
 
 **To Do:**
 
-1. Go through the [GitHub tutorial](http://try.github.io/]
+1. Go through the [GitHub tutorial](http://try.github.io/])
 1. Get added to the [email distribution](https://groups.google.com/forum/#!forum/trc-prop/join).
 1. Create a slack account
  * Username should be similar to your school username: i.e. cmflannery, cflannery
@@ -14,7 +14,6 @@ This guide will help get new members of the Triton Rocket Club Propulsion Team g
 1. Get a student Autodesk account and download [Inventor 2017](http://www.autodesk.com/education/free-software/all)
 1. Join the [Facebook group](https://www.facebook.com/groups/UCSDTRC/)
 1. Create an account on the [Rocketry Forum](http://www.rocketryforum.com/)
-1. R
 
 **Software**
 
